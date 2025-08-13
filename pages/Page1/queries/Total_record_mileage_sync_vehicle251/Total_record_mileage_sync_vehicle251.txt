@@ -1,0 +1,1 @@
+SELECT COUNT(*) from mileage_sync_vehicle25 WHERE device_id LIKE '%{{Table1.searchText}}%';

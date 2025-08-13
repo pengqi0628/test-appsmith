@@ -1,0 +1,12 @@
+SELECT
+  *
+FROM
+  mileage_sync_vehicle25
+WHERE
+  device_id LIKE '%{{Table1.searchText}}%'
+ORDER BY
+  {{Table1.sortOrder.column || 'id'}} {{Table1.sortOrder.order !== "desc" ? "" : "DESC"}}
+LIMIT
+  {{Table1.pageSize}}
+OFFSET
+  {{Table1.pageOffset}}
